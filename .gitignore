@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local secrets
+.env
+mcp.json
+
+# BigQuery MCP toolbox binary (auto-downloaded at runtime)
+toolbox/
+
+# Chat history database
+chat_history.db
+chat_history.db-*
+
+# Local editor / agent settings
+.claude/
+
+# Archives (data is shipped as plain dirs, not committed)
+*.rar
+*.zip
+*.7z
+
+# Zeek sample log data (not pushed)
+zeek/
+zeek_cleaned/
